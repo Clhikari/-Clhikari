@@ -63,7 +63,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-835%20hrs%2042%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-613%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-613%20hrs%2026%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -71,34 +71,33 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    8 hrs 52 mins       ██████████████░░░░░░░░░░░   56.24 % 
-JavaScript               2 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
-Python                   1 hr 38 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
-Java                     54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
-Markdown                 37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
+Other                    3 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   33.52 % 
+JavaScript               2 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
+Python                   1 hr 38 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
+Java                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+Markdown                 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 34 mins (93.63%)
+⏱ AI Coding Time: 8 hrs 58 mins (90.05%)
 
 ✍️ 745 lines written by AI, 8 lines written by hand (98.94% AI-written)
 
-🔤 6,193,660 Input Tokens, 1,500,637 Output Tokens
+🔤 4,585,438 Input Tokens, 1,189,145 Output Tokens
 
-💵 $475.05 Estimated AI Cost This Week
+💵 $369.57 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 97 AI Prompts
+🧠 11 AI Sessions, 57 AI Prompts
 
 GPT                      640 lines           █████████████████████░░░░   84.88 % 
 Vscode                   114 lines           ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 98.94% of written lines came from AI
-📝 Concise Prompter — average 84 characters per prompt
+📝 Concise Prompter — average 88 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 1.95% of changed lines were hand-edited
 ```
